@@ -1,0 +1,20 @@
+.env*
+*.key
+*.pem
+# 模型權重與音檔資料不進 repo
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.ggml
+*.mlmodel
+*.mlpackage/
+models/
+data/
+*.wav
+*.mp3
+*.flac
+.DS_Store
